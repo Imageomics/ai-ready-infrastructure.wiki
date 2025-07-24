@@ -15,5 +15,5 @@
 | 3:00pm | Break | | 
 | 3:15pm | Re-Re-Mixed Breakouts: Hands on: Evaluative Use Cases | Matt Thompson<br>Breakouts: Alex W, Carrie, Christine, Gina, Kate (online), Matt | _evaluative use cases (question + data + models + …); (Data sets [something more standardized] + Question + AI methods + People who will lead the "breaking")_
 | 4:45pm | Session Summaries| All (Jenny Grabmeier) |
-| 5:00pm | Conclusions and Next Steps | | All (Jenny Grabmeier) | _plan the next workshop, follow-on discussions, et al._
+| 5:00pm | Conclusions and Next Steps |  All (Jenny Grabmeier) | _plan the next workshop, follow-on discussions, et al._
 | 6:00pm | Adjourn to optional social time |
