@@ -1,5 +1,5 @@
 | Name | Organization |
-|------|-----------------|------|--------|
+|------|-----------------|
 | Tanya Berger-Wolf  |  ABC Global Center, Imageomics Institute, The Ohio State University | 
 | Diane Boghrat  | ABC Global Center, Imageomics Institute, The Ohio State University | 
 | Ethan Brown  |  University of Notre Dame | 
