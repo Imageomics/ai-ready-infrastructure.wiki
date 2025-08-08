@@ -1,5 +1,6 @@
 | Name | Organization |
 |--------------|-----------------|
+|Luiza Antonie | University of Guelph |
 | Tanya Berger-Wolf  |  AI and Biodiversity Change Global Center, Imageomics Institute, The Ohio State University | 
 | Diane Boghrat  | AI and Biodiversity Change Global Center, Imageomics Institute, The Ohio State University | 
 | Ethan Brown  |  University of Notre Dame | 
@@ -36,3 +37,4 @@
 | Alex White  |  Smithsonian Institute Chief Data Office | 
 | Dominik Winecki  |  Imageomics Institute, The Ohio State University | 
 | Net Zhang  |  AI and Biodiversity Change Global Center, The Ohio State University | 
+| Xiangliang Zhang| University of Notre Dame | 
