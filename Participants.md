@@ -1,15 +1,15 @@
 | Name | Organization |
 |--------------|-----------------|
-| Tanya Berger-Wolf  |  ABC Global Center, Imageomics Institute, The Ohio State University | 
-| Diane Boghrat  | ABC Global Center, Imageomics Institute, The Ohio State University | 
+| Tanya Berger-Wolf  |  AI and Biodiversity Change Global Center, Imageomics Institute, The Ohio State University | 
+| Diane Boghrat  | AI and Biodiversity Change Global Center, Imageomics Institute, The Ohio State University | 
 | Ethan Brown  |  University of Notre Dame | 
-| Elizabeth Campolongo  |  ABC Global Center, Imageomics Institute, The Ohio State University | 
+| Elizabeth Campolongo  |  AI and Biodiversity Change Global Center, Imageomics Institute, The Ohio State University | 
 | Marty Downs  |  Long Term Ecological Research Network | 
 | Chandra Earl  |  National Ecological Observatory Network Biorepository | 
 | Gina Glenne  |  U.S. Fish & Wildlife | 
 | Jenny Grabmeier  |  The Ohio State University, Translational Data Analytics Institute | 
 | Paul Hanson  |  Long Term Ecological Research Network, Environmental Data Initiative, University of Wisconsin, Madison | 
-| Ryan Horns  |  ABC Global Center, Imageomics Institute, The Ohio State University | 
+| Ryan Horns  |  AI and Biodiversity Change Global Center, Imageomics Institute, The Ohio State University | 
 | Florence Hudson  |  Northeast Big Data Innovation Hub | 
 | Kate Ingenloff  |  Global Biodiversity Information Facility | 
 | Jenna Kline  |  Imageomics Institute, The Ohio State University | 
