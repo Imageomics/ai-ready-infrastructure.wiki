@@ -3,7 +3,7 @@
 | **8:00am**| Coffee and Networking| | _caffeinate and network_
 | **9:00am** | Welcome, Introductions and Overview: Why We Are Here | Tanya Berger-Wolf | _A shared vision & purpose for the infrastructure effort are established._
 | **9:15am**| Purpose of Today: What We Are Doing | Eric Sokol and Max Tarjan | _Shared goals and expectations for the day are established_
-| **9:30am** | "AI Readiness" Defined: What We Mean | Alex White, Elizabeth Campolongo, Nick Lyon | _Definitions and concepts are established for "AI readiness" (e.g., Ready for use w AI for complex operations vs. ready to be prepared w AI for inclusion w other data for complex operations)._
+| **9:30am** | "AI Readiness" Defined: What We Mean | Alex White, Elizabeth Campolongo, Nick Lyon, Hilmar Lapp | _Definitions and concepts are established for "AI readiness" (e.g., Ready for use w AI for complex operations vs. ready to be prepared w AI for inclusion w other data for complex operations)._
 | **10:00am** | How AI Can Help Make Data AI-Ready | Arnab Nandi, Gina Glenne, Tanya Berger-Wolf | _Capabilities of AI to make data useable for complex operations are discussed shared and understood._
 | **10:30am** | Speed Round: Relevant AI Types & Tools<br>1 slide/3 parts: What I Bring, What I Need, How I Am Special | All (Jenny Grabmeier) | _Participants get a better acquainted with each other and various use cases & each other by answering what are your data, what are your tools, what are your requirements._
 | **11:30am** | OVerview: The WILDLABS Inventory | Talia Speaker (online) | _An overview of WILDLABS' Inventory project._
